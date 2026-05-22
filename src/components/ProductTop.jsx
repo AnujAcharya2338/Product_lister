@@ -70,7 +70,7 @@ const products = [
         </div>
 
         <div className="flex gap-5 m-4 w-full justify-between px-2">
-          <div className="bg-gray-200">
+          <div className="bg-gray-200 hidden md;flex">
             <button className="bg-white px-8 m-1 rounded-xl">All</button>
             <button className="bg-white px-5 m-1 rounded-xl">Available</button>
             <button className="bg-white px-5 m-1 rounded-xl">Unavailable</button>
@@ -79,7 +79,7 @@ const products = [
             <button>Tables</button>
             <button>Columns</button>
             <button>Filter</button>
-            <div className="relative flex items-center border rounded-md px-2">
+            <div className="relative flex items-center  hidden md:flex border rounded-md px-2">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} />
               <input className="pl-10 outline-none" placeholder="Search" type="text" />
             </div>
