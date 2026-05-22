@@ -1,5 +1,5 @@
 import { Search } from "lucide-react";
-import ProductCard from "./ProductCard";  // ← add this
+import ProductCard from "./ProductCard"; 
 
 function ProductTop() {
 const products = [
@@ -49,7 +49,6 @@ const products = [
 
   return (
     <div className="flex">
-      {/* Sidebar */}
       <div className="bg-white min-h-screen mx-5 hidden md:flex flex-col w-80 px-8 py-8 gap-6">
         <a href="">Dashboard</a>
         <a href="">Product</a>
@@ -62,7 +61,6 @@ const products = [
         <a href="">Feedback</a>
       </div>
 
-      {/* Main content */}
       <div className="flex-1 mx-5 p-6 overflow-y-auto bg-white">
         <div className="flex justify-between items-center">
           <h2 className="text-4xl">Products</h2>
@@ -71,7 +69,6 @@ const products = [
           </button>
         </div>
 
-        {/* Filter bar */}
         <div className="flex gap-5 m-4 w-full justify-between px-2">
           <div className="bg-gray-200">
             <button className="bg-white px-8 m-1 rounded-xl">All</button>
@@ -89,7 +86,6 @@ const products = [
           </div>
         </div>
 
-        {/* ✅ Product grid goes HERE */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4">
           {products.map(product => (
             <ProductCard key={product.id} {...product} />
