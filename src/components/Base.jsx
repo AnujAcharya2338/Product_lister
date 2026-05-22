@@ -20,14 +20,14 @@ function Base() {
             id=""
           />
         </div>
-        <div className="items-center hidden md:flex gap-6 ">
+        <div className="items-center hidden xl:flex gap-6 ">
           <a href="">Home</a>
           <a href="">Products</a>
           <a href="">Blogs</a>
           <a href="">About</a>
           <ShoppingCart size={24} />
         </div>
-        <Menu className="md:hidden" size={24} />
+        <Menu className="xl:hidden" size={24} />
       </div>
 
       

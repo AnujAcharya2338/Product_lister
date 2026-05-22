@@ -49,7 +49,7 @@ const products = [
 
   return (
     <div className="flex">
-      <div className="bg-white min-h-screen mx-5 hidden md:flex flex-col w-80 px-8 py-8 gap-6">
+      <div className="bg-white min-h-screen mx-5 hidden xl:flex flex-col w-80 px-8 py-8 gap-6">
         <a href="">Dashboard</a>
         <a href="">Product</a>
         <a href="">Sales</a>
@@ -70,16 +70,14 @@ const products = [
         </div>
 
         <div className="flex gap-5 m-4 w-full justify-between px-2">
-          <div className="bg-gray-200 hidden md;flex">
+          <div className="bg-gray-200 hidden xl:flex">
             <button className="bg-white px-8 m-1 rounded-xl">All</button>
             <button className="bg-white px-5 m-1 rounded-xl">Available</button>
             <button className="bg-white px-5 m-1 rounded-xl">Unavailable</button>
           </div>
           <div className="flex items-center gap-6">
-            <button>Tables</button>
-            <button>Columns</button>
-            <button>Filter</button>
-            <div className="relative flex items-center  hidden md:flex border rounded-md px-2">
+            
+            <div className="relative flex items-center  hidden xl:flex border rounded-md px-2">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} />
               <input className="pl-10 outline-none" placeholder="Search" type="text" />
             </div>
